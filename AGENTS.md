@@ -3,3 +3,6 @@ Use `.agents/skills/blocky-shorts/SKILL.md` for all video work. Keep episode fil
 
 ## Cloud execution
 In Codex Cloud read `cloud/README.md`. Use `bash cloud/setup.sh` to check the real EGL context, and `bash cloud/render.sh` for native quality previews and resumable frame batches. Dependency installation in the environment setup step uses `bash cloud/setup.sh --install` with user authorization. Do not assume access to a discrete GPU or persistent task files. Retain visual review and native 4K requirements; export artifacts before ending the task. Never commit render outputs or secret keys.
+
+## GitHub Codespaces + OpenCode
+Read `codespaces/README-AR.md` for the mobile workflow. The devcontainer invokes `codespaces/setup.sh`; launch the private browser UI with `bash codespaces/start.sh` from the repository root. OpenCode discovers the canonical skill in `.agents/skills/`. Use only explicitly free models, never enable paid fallback or share the server password. Keep port 4096 private. Run `bash cloud/setup.sh` and inspect the benchmark before production. Preserve native 4K, visual review gate, original narration, and Bob identity. Save episode files inside the ignored `projects/` directory and download deliverables before deleting the codespace. Stop the codespace when idle; no unlimited free compute or GPU is assumed.
