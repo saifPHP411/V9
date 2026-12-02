@@ -19,5 +19,6 @@
         "terminal.integrated.defaultProfile.linux": "bash"
       }
     }
-  }
+  },
+  "postStartCommand": "bash codespaces/start.sh"
 }
