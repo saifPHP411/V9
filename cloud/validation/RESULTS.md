@@ -1,0 +1,2 @@
+# Cloud compatibility adaptation of V9
+Linux validation on the available local sandbox: Node 22.16.0; actual 64x64 EGL context with 4x MSAA; six Node test files passed. The cloud render wrapper passed strict checks on the 6-second V9 benchmark, with no warnings, and rendered one actual preview at scale .125 using native EGL. The install branch was not exercised because dependencies were already present. Not tested in the actual Codex Cloud service; no full episode or new native 4K run for this adaptation. Visual engine is unchanged from V9.

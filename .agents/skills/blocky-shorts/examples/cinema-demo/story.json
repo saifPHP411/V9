@@ -1,0 +1,120 @@
+{
+  "title": "Cinema lighting and camera proof",
+  "fps": 30,
+  "tail": 0,
+  "style": {
+    "captions": false
+  },
+  "cast": {
+    "bob": {
+      "preset": "bob"
+    }
+  },
+  "shots": [
+    {
+      "set": "studio",
+      "setOpts": {
+        "color": "#739798"
+      },
+      "mood": "day",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "spot": "center",
+          "face": 0,
+          "expr": "proud",
+          "hold": {
+            "type": "spaghetti",
+            "roll": {
+              "at": 0.24,
+              "dur": 1.04,
+              "distance": 0.72,
+              "sound": false
+            }
+          },
+          "do": [
+            {
+              "do": "carry",
+              "at": 0,
+              "until": "end",
+              "fade": 0
+            },
+            {
+              "do": "look",
+              "yaw": 0.32,
+              "at": 0.15,
+              "dur": 1.25
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "reveal",
+        "shot": "cowboy",
+        "from": "front",
+        "compose": [
+          0.46,
+          0.46
+        ]
+      },
+      "lighting": {
+        "profile": "interior",
+        "cues": [
+          {
+            "at": 1,
+            "dur": 0.7,
+            "profile": "emergency"
+          }
+        ]
+      }
+    },
+    {
+      "set": "studio",
+      "setOpts": {
+        "color": "#739798"
+      },
+      "mood": "night",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "spot": "center",
+          "face": 0,
+          "expr": "proud",
+          "hold": {
+            "type": "spaghetti",
+            "roll": {
+              "at": 0.24,
+              "dur": 1.04,
+              "distance": 0.72,
+              "sound": false
+            }
+          },
+          "do": [
+            {
+              "do": "carry",
+              "at": 0,
+              "until": "end",
+              "fade": 0
+            },
+            {
+              "do": "look",
+              "yaw": 0.32,
+              "at": 0.15,
+              "dur": 1.25
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "reaction",
+        "compose": [
+          0.46,
+          0.43
+        ]
+      },
+      "lighting": "mystery"
+    }
+  ]
+}

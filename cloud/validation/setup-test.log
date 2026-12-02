@@ -1,0 +1,63 @@
+/usr/bin/ffmpeg
+/usr/bin/ffprobe
+EGL 4x MSAA context OK
+TAP version 13
+# PASS: camera presets, overrides, lens defaults, easing, lighting values
+# Subtest: tests/cinema.test.mjs
+ok 1 - tests/cinema.test.mjs
+  ---
+  duration_ms: 56.270134
+  type: 'test'
+  ...
+# PASS: real Three.js mascot mesh construction (108 meshes), animated face materials and joints; canvas painting mocked
+# Subtest: tests/mascot-rig.test.mjs
+ok 2 - tests/mascot-rig.test.mjs
+  ---
+  duration_ms: 249.583873
+  type: 'test'
+  ...
+# PASS: canonical identity, old wardrobe lock, expressions, NPC isolation, reference assets
+# Subtest: tests/mascot.test.mjs
+ok 3 - tests/mascot.test.mjs
+  ---
+  duration_ms: 48.542946
+  type: 'test'
+  ...
+# PASS: deterministic distance-based gait and bounded gaze
+# PASS: sagittal stance travels opposite root distance; shoe rotation compensated
+# Subtest: tests/motion-pro.test.mjs
+ok 4 - tests/motion-pro.test.mjs
+  ---
+  duration_ms: 52.297451
+  type: 'test'
+  ...
+# PASS: platform selection, interpreter override, Windows browser path construction
+# Subtest: tests/platform.test.mjs
+ok 5 - tests/platform.test.mjs
+  ---
+  duration_ms: 50.827667
+  type: 'test'
+  ...
+# city 567 meshes
+# street 1077 meshes
+# restaurant 111 meshes
+# classroom 135 meshes
+# bedroom 78 meshes
+# school_hall 283 meshes
+# park 176 meshes
+# PASS: materials, articulated motion, environment construction and lighting states
+# Subtest: tests/production.test.mjs
+ok 6 - tests/production.test.mjs
+  ---
+  duration_ms: 1532.760709
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1653.648685

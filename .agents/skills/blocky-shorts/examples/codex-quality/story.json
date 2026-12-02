@@ -1,0 +1,136 @@
+{
+  "title": "V9 Codex visual benchmark",
+  "fps": 30,
+  "style": {
+    "captions": false
+  },
+  "cast": {
+    "bob": {
+      "preset": "bob"
+    },
+    "friend": {
+      "preset": "girl",
+      "hair": "long",
+      "shirt": "#35516d",
+      "pants": "#627a9a"
+    }
+  },
+  "shots": [
+    {
+      "set": "city",
+      "mood": "sunset",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "face": 0,
+          "do": [
+            {
+              "do": "startledTurn",
+              "at": 0.2,
+              "dur": 1.5,
+              "side": "left"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "hero",
+        "shot": "full",
+        "from": "front",
+        "side": 8,
+        "tight": 0.92,
+        "dof": 0.18
+      },
+      "lighting": "golden"
+    },
+    {
+      "set": "park",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            -2
+          ],
+          "face": 0,
+          "do": [
+            {
+              "do": "run",
+              "at": 0.1,
+              "to": [
+                0,
+                0,
+                6
+              ],
+              "dur": 1.8
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "pursuit",
+        "from": "front",
+        "side": 8,
+        "dof": 0,
+        "move": "push",
+        "amount": 0.07,
+        "shot": "full",
+        "tight": 1.02
+      },
+      "lighting": "golden"
+    },
+    {
+      "set": "restaurant",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            -1.4,
+            0,
+            1
+          ],
+          "face": 0,
+          "gaze": "friend",
+          "do": [
+            {
+              "do": "whisper",
+              "at": 0.2,
+              "dur": 1.4
+            }
+          ]
+        },
+        "friend": {
+          "at": [
+            1.6,
+            0,
+            1
+          ],
+          "face": -25,
+          "gaze": "bob",
+          "expr": "surprised"
+        }
+      },
+      "camera": {
+        "on": [
+          "bob",
+          "friend"
+        ],
+        "preset": "dialogue",
+        "shot": "medium",
+        "from": "front",
+        "side": 0,
+        "dof": 0.4,
+        "tight": 0.82
+      },
+      "lighting": "interior"
+    }
+  ]
+}

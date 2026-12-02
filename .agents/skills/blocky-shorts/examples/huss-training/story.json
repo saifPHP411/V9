@@ -1,0 +1,362 @@
+{
+  "title": "Huss Training",
+  "width": 720,
+  "height": 1280,
+  "fps": 30,
+  "tail": 0,
+  "style": {
+    "caption": {
+      "size": 54,
+      "y": 0.76
+    },
+    "vignette": 0.18,
+    "blurSamples": 3
+  },
+  "cast": {
+    "bob": {
+      "preset": "bob"
+    },
+    "pal": {
+      "preset": "farmer"
+    },
+    "chef": {
+      "preset": "chef"
+    }
+  },
+  "shots": [
+    {
+      "set": "farm",
+      "mood": "day",
+      "lines": [
+        "Training in secret.",
+        "Not swords.",
+        "Not muscles."
+      ],
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            5
+          ],
+          "face": 0,
+          "expr": "sus",
+          "do": [
+            {
+              "do": "carry",
+              "at": 0,
+              "until": "end",
+              "fade": 0
+            },
+            {
+              "do": "look",
+              "yaw": 0.32,
+              "at": "#0",
+              "dur": 1
+            },
+            {
+              "expr": "sus",
+              "at": "#1"
+            },
+            {
+              "expr": "proud",
+              "at": "#2"
+            }
+          ],
+          "hold": "spaghetti"
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "shot": "close",
+        "look": [
+          0.1,
+          0.4,
+          0
+        ],
+        "from": "front-right",
+        "move": "static",
+        "side": -10
+      }
+    },
+    {
+      "set": "farm",
+      "mood": "day",
+      "lines": [
+        "Bob is learning",
+        "to speed-walk home",
+        "in three seconds,"
+      ],
+      "cast": {
+        "bob": {
+          "at": [
+            -3,
+            0,
+            7
+          ],
+          "face": 0,
+          "expr": "sus",
+          "do": [
+            {
+              "do": "walk",
+              "to": [
+                3,
+                0,
+                8
+              ],
+              "dur": 2.5,
+              "face": "front",
+              "steps": {
+                "fromHz": 2.7,
+                "toHz": 4.4,
+                "gain": 0.3
+              }
+            },
+            {
+              "do": "carry",
+              "at": 0,
+              "until": "end",
+              "fade": 0
+            }
+          ],
+          "hold": "spaghetti"
+        }
+      },
+      "camera": {
+        "on": "feet:bob",
+        "shot": "medium",
+        "from": "front-left",
+        "move": "static",
+        "angle": "eye",
+        "look": [
+          0,
+          0.1,
+          0
+        ]
+      }
+    },
+    {
+      "set": "farm",
+      "mood": "day",
+      "lines": [
+        "holding a plate",
+        "of spaghetti."
+      ],
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            5
+          ],
+          "face": 0,
+          "expr": "nervous",
+          "hold": {
+            "type": "spaghetti",
+            "roll": {
+              "at": {
+                "line": 1,
+                "word": "spaghetti"
+              },
+              "dur": 0.65,
+              "distance": 0.71,
+              "gain": 0.38
+            }
+          },
+          "do": [
+            {
+              "do": "carry",
+              "at": 0,
+              "until": "end",
+              "fade": 0
+            },
+            {
+              "do": "steady",
+              "at": {
+                "line": 1,
+                "word": "spaghetti"
+              },
+              "dur": 0.67
+            },
+            {
+              "expr": "proud",
+              "at": "#1"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "shot": "close",
+        "from": "front-right",
+        "look": [
+          0,
+          0.28,
+          0
+        ],
+        "move": "static",
+        "whip": {
+          "to": "held:bob",
+          "at": {
+            "line": 0,
+            "word": "plate",
+            "offset": -0.06
+          },
+          "dur": 0.31,
+          "shot": "medium",
+          "angle": "high",
+          "from": "front",
+          "look": [
+            0,
+            0.12,
+            0
+          ],
+          "move": "static",
+          "sfx": false
+        }
+      }
+    },
+    {
+      "set": "farm",
+      "mood": "day",
+      "lines": [
+        "The town laughs."
+      ],
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            8
+          ],
+          "face": 0,
+          "expr": "proud",
+          "hold": "spaghetti",
+          "do": [
+            {
+              "do": "carry",
+              "at": 0,
+              "until": "end",
+              "fade": 0
+            }
+          ]
+        },
+        "pal": {
+          "at": [
+            -3,
+            0,
+            6
+          ],
+          "do": [
+            {
+              "do": "laugh",
+              "dur": 1.3
+            }
+          ]
+        },
+        "chef": {
+          "at": [
+            3,
+            0,
+            6
+          ],
+          "do": [
+            {
+              "do": "doubleTake",
+              "at": 0.15,
+              "dur": 1.05,
+              "side": "left"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "chef",
+        "shot": "medium",
+        "from": "front-left",
+        "move": "push"
+      }
+    }
+  ],
+  "openings": {
+    "A": {
+      "camera": {
+        "on": "bob",
+        "shot": "close",
+        "look": [
+          0.1,
+          0.4,
+          0
+        ],
+        "from": "front-right",
+        "move": "static",
+        "side": -10
+      }
+    },
+    "B": {
+      "camera": {
+        "on": "bob",
+        "shot": "full",
+        "from": "front",
+        "angle": "eye",
+        "move": "push",
+        "look": [
+          -0.6,
+          0,
+          0
+        ]
+      },
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            5
+          ],
+          "face": 0,
+          "expr": "sus",
+          "do": [
+            {
+              "do": "carry",
+              "at": 0,
+              "until": "end",
+              "fade": 0
+            },
+            {
+              "do": "look",
+              "at": "#1",
+              "dur": 0.55,
+              "yaw": 0.4
+            }
+          ]
+        }
+      },
+      "props": [
+        {
+          "type": "table",
+          "at": [
+            -1.4,
+            0,
+            6.6
+          ]
+        },
+        {
+          "type": "spaghetti",
+          "at": [
+            -1.4,
+            2.77,
+            6.6
+          ],
+          "grips": [
+            {
+              "actor": "bob",
+              "arm": "R",
+              "at": 0.17,
+              "dur": 0.46
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

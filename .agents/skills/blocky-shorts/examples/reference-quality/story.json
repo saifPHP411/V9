@@ -1,0 +1,126 @@
+{
+  "title": "Stream Chaos visual benchmark",
+  "fps": 30,
+  "style": {
+    "captions": true,
+    "caption": {
+      "uppercase": true,
+      "highlight": "#ff9e28"
+    }
+  },
+  "cast": {
+    "bob": {
+      "preset": "bob"
+    },
+    "friend": {
+      "preset": "girl",
+      "hair": "long",
+      "hairColor": "#251c20",
+      "shirt": "#263447",
+      "pants": "#567e9e",
+      "shirtDesign": "stripes",
+      "skin": "#f9d2a4"
+    }
+  },
+  "shots": [
+    {
+      "set": "city",
+      "mood": "day",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            1
+          ],
+          "face": 0,
+          "expr": "mascotSmile",
+          "do": [
+            {
+              "do": "scan",
+              "at": 0.8,
+              "dur": 1.0
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "hero",
+        "shot": "full",
+        "tight": 0.87,
+        "from": "front",
+        "side": 8,
+        "angle": "eye"
+      },
+      "lighting": "daylight"
+    },
+    {
+      "set": "classroom",
+      "mood": "day",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            3.5
+          ],
+          "expr": "shock",
+          "face": 180,
+          "do": [
+            {
+              "do": "recoil",
+              "at": 0.3,
+              "dur": 1.1
+            }
+          ]
+        },
+        "friend": {
+          "at": [
+            3.8,
+            0,
+            3.5
+          ],
+          "expr": "smirk",
+          "face": 180
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "reaction",
+        "from": "front",
+        "side": 0
+      },
+      "lighting": "interior"
+    },
+    {
+      "set": "bedroom",
+      "mood": "night",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "spot": "center",
+          "expr": "scared",
+          "face": 0,
+          "do": [
+            {
+              "do": "flinch",
+              "at": 0.4,
+              "dur": 1.2
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "suspense",
+        "tight": 0.75,
+        "from": "front",
+        "angle": "eye"
+      },
+      "lighting": "mystery"
+    }
+  ]
+}

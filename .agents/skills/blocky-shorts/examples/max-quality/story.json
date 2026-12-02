@@ -1,0 +1,135 @@
+{
+  "title": "Stream Chaos V7 lens and performance benchmark",
+  "fps": 30,
+  "style": {
+    "captions": false
+  },
+  "cast": {
+    "bob": {
+      "preset": "bob"
+    },
+    "friend": {
+      "preset": "girl",
+      "hair": "long",
+      "shirt": "#35516d",
+      "pants": "#627a9a"
+    }
+  },
+  "shots": [
+    {
+      "set": "school_hall",
+      "mood": "day",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            2
+          ],
+          "face": 0,
+          "do": [
+            {
+              "do": "startledTurn",
+              "at": 0.2,
+              "dur": 1.5,
+              "side": "left"
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "heroClose",
+        "from": "front-left",
+        "side": 10,
+        "dof": 0.75,
+        "shot": "medium",
+        "tight": 0.9
+      },
+      "lighting": "interior"
+    },
+    {
+      "set": "park",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            0,
+            0,
+            -2
+          ],
+          "face": 0,
+          "do": [
+            {
+              "do": "run",
+              "at": 0.1,
+              "to": [
+                0,
+                0,
+                6
+              ],
+              "dur": 1.8
+            }
+          ]
+        }
+      },
+      "camera": {
+        "on": "bob",
+        "preset": "pursuit",
+        "from": "front",
+        "side": 8,
+        "dof": 0,
+        "move": "push",
+        "amount": 0.07,
+        "shot": "full",
+        "tight": 0.95
+      },
+      "lighting": "golden"
+    },
+    {
+      "set": "restaurant",
+      "dur": 2,
+      "cast": {
+        "bob": {
+          "at": [
+            -1.4,
+            0,
+            1
+          ],
+          "face": 0,
+          "gaze": "friend",
+          "do": [
+            {
+              "do": "whisper",
+              "at": 0.2,
+              "dur": 1.4
+            }
+          ]
+        },
+        "friend": {
+          "at": [
+            1.6,
+            0,
+            1
+          ],
+          "face": -25,
+          "gaze": "bob",
+          "expr": "surprised"
+        }
+      },
+      "camera": {
+        "on": [
+          "bob",
+          "friend"
+        ],
+        "preset": "dialogue",
+        "shot": "medium",
+        "from": "front",
+        "side": 0,
+        "dof": 0.65
+      },
+      "lighting": "interior"
+    }
+  ]
+}

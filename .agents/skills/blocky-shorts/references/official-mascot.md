@@ -1,0 +1,11 @@
+# Stream Chaos — official protagonist (Bob)
+
+The user's original avatar is the authoritative identity reference: `assets/mascot/original-avatar.png`. The approved full-body turnaround and expression sheet is `assets/mascot/character-reference.png`. Read both when directing every episode. The turnaround supplies the lower-body design not visible in the original avatar.
+
+**Mandatory lead:** use cast ID `bob` and `preset: "bob"` in every new Stream Chaos story, unless the user explicitly requests a different protagonist. For an unnamed main character, write Bob as the lead. Existing scripts keep their wording; cast Bob as the appropriate protagonist without silently rewriting narration. For an explicitly different character requested by the user, ask whether Bob should appear in a supporting role if necessary. Do not replace background actors or other named characters with Bob.
+
+The identity is fixed across episodes, camera angles and lighting: layered chestnut-brown swept/spiky hair, black sunglasses resting above the eyes, warm peach skin, small dark beauty mark beside the mouth, bright red open collared overshirt over white tee, charcoal cargo pants, white/black sneakers. His signature promotional expression is a winking, toothy open grin. Expressions and gestures change naturally with story events; he need not smile while afraid or sad. Use `mascotSmile` for the signature expression; all normal expression presets remain available. The reference is not a flat billboard to insert in a 3D shot. The bundled procedural rig approximates it with actual 3D mesh details and an animated face, not an exact imported/sculpted asset. Keep the images as the reference when further refining the 3D asset.
+
+The engine locks the canonical appearance when the cast ID is Bob (case insensitive), the preset is bob, or mascot is true. Legacy color and hat overrides cannot silently replace him. New project templates use Bob. Backpack and expression are permitted overrides. Effects and lighting may change his appearance temporarily, but never redesign him.
+
+Before final delivery, review a front and three-quarter shot and compare silhouette, face, hair, glasses, jacket, cargo pants, shoes, and motion with the reference. Never claim a pixel-identical match or a completed 4K test without evidence.

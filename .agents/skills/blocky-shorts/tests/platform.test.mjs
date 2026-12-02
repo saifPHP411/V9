@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {pythonCommand,windowsBrowserCandidates,productionBackend} from '../scripts/platform.mjs';
+assert.equal(pythonCommand('win32',{}),'python');
+assert.equal(pythonCommand('linux',{}),'python3');
+assert.equal(pythonCommand('win32',{BS_PYTHON:'C:\\My Env\\python.exe'}),'C:\\My Env\\python.exe');
+assert.deepEqual(windowsBrowserCandidates({ProgramFiles:'C:\\Program Files'}),['C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe','C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe']);
+assert.equal(windowsBrowserCandidates({LOCALAPPDATA:'C:\\Users\\Example\\AppData\\Local'}).length,2);
+assert.equal(productionBackend('win32',false,true),'webgl');
+assert.equal(productionBackend('linux',true,true),'quality');
+assert.equal(productionBackend('linux',false,true),'webgl');
+console.log('PASS: platform selection, interpreter override, Windows browser path construction');

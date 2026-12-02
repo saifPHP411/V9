@@ -1,0 +1,14 @@
+{
+ "fps": 30,
+ "frames": 180,
+ "duration": 6,
+ "width": 2160,
+ "height": 3840,
+ "story_sha256": "861b2e2c0a7966b135bfbd208f9a64712852a466db199cfed9dc920a1ece2f7c",
+ "timing_sha256": null,
+ "engine_sha256": "1bb5ff89c0f766d4b20107233613746a1cf73832cde69530de54fe3f3b734f7a",
+ "driver_sha256": "23d82b0d8f24d643445b2c0e01f60848e44b96d31907622dbb80efdabf8e5c78",
+ "gpu": false,
+ "backend": "quality",
+ "frame_format": "png"
+}

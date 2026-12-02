@@ -1,0 +1,149 @@
+[
+ {
+  "shot": 1,
+  "t": 0.16,
+  "set": "city",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.479,
+    "y": 0.349,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 1,
+  "t": 1,
+  "set": "city",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.484,
+    "y": 0.371,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 1,
+  "t": 1.84,
+  "set": "city",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.498,
+    "y": 0.353,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 2,
+  "t": 2.16,
+  "set": "park",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.491,
+    "y": 0.38,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 2,
+  "t": 3,
+  "set": "park",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.48,
+    "y": 0.399,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 2,
+  "t": 3.84,
+  "set": "park",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.494,
+    "y": 0.371,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 3,
+  "t": 4.16,
+  "set": "restaurant",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.325,
+    "y": 0.39,
+    "visible": true,
+    "headWithinFrame": true
+   },
+   {
+    "id": "friend",
+    "x": 0.671,
+    "y": 0.397,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 3,
+  "t": 5,
+  "set": "restaurant",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.319,
+    "y": 0.388,
+    "visible": true,
+    "headWithinFrame": true
+   },
+   {
+    "id": "friend",
+    "x": 0.676,
+    "y": 0.391,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ },
+ {
+  "shot": 3,
+  "t": 5.84,
+  "set": "restaurant",
+  "actors": [
+   {
+    "id": "bob",
+    "x": 0.309,
+    "y": 0.378,
+    "visible": true,
+    "headWithinFrame": true
+   },
+   {
+    "id": "friend",
+    "x": 0.687,
+    "y": 0.387,
+    "visible": true,
+    "headWithinFrame": true
+   }
+  ]
+ }
+]
