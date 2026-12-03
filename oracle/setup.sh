@@ -7,7 +7,7 @@ cd "$ROOT"
 [[ "$ROOT" != *[[:space:]%]* && "$HOME" != *[[:space:]%]* ]] || { echo 'Use a path without spaces or percent signs.' >&2; exit 1; }
 sudo apt-get update
 sudo apt-get install -y ca-certificates curl git xz-utils ffmpeg python3 python3-venv libegl1 libgl1 libegl-mesa0 libgl1-mesa-dri util-linux dbus-user-session
-export PATH="$HOME/.local/streamchaos-node/bin:$HOME/.local/bin:$HOME/.opencode/bin:$PATH"
+export PATH="$HOME/.local/streamchaos-node/bin:$HOME/.local/bin:$HOME/.opencode/bin:/usr/local/bin:/usr/bin:/bin"
 if ! node -e 'if(!require("node:module").registerHooks) process.exit(1)' 2>/dev/null; then
   case "$(uname -m)" in aarch64|arm64) ARCH=arm64;; x86_64) ARCH=x64;; *) echo 'Unsupported architecture'; exit 1;; esac
   TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
@@ -69,7 +69,7 @@ systemctl --user enable --now streamchaos-opencode.service
 systemctl --user enable --now streamchaos-render.service
 # Check actual HTTP listener, not merely systemd process status.
 for i in $(seq 1 30); do
-  if curl -s --max-time 2 -o /dev/null http://127.0.0.1:4096/; then
+  if systemctl --user is-active --quiet streamchaos-opencode.service && curl -s --max-time 2 -o /dev/null http://127.0.0.1:4096/; then
     echo 'OpenCode is listening privately on 127.0.0.1:4096.'
     echo 'From the phone use an SSH tunnel; do not open this port publicly.'
     echo 'Check render queue: bash oracle/render.sh status'
