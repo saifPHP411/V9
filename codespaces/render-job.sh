@@ -25,6 +25,11 @@ launch() {
     echo 'Render worker already running.'
     return 0
   fi
+  if [[ "${STREAMCHAOS_RENDER_SYSTEMD:-0}" == 1 ]]; then
+    systemctl --user start streamchaos-render.service
+    echo "Oracle render service requested. Check: bash oracle/render.sh status"
+    return 0
+  fi
   nohup bash "$ROOT/codespaces/render-job.sh" worker </dev/null >>"$STATE/worker.log" 2>&1 &
   echo "Render worker launched (PID $!). Check: bash codespaces/render-job.sh status"
 }
